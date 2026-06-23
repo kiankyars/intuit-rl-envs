@@ -33,9 +33,16 @@ intuit-rl-envs/
 │   ├── horizon/
 │   ├── escalation/
 │   └── reversibility/
+├── STEERING.md                 # control doc: goal, definition of done, guardrails
+├── content/                    # distribution: launch thread, explainer outline
 ├── pyproject.toml
 └── .github/workflows/pages.yml
 ```
+
+`STEERING.md` is the control doc an agent reads at the start of every run —
+north star, definition of done, and the never-touch guardrails. `content/`
+holds the build-in-public layer (launch thread + explainer outline): the repo
+is the artifact, `content/` is how it gets seen.
 
 ## Run the site locally
 
